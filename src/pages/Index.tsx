@@ -1,23 +1,20 @@
 import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/landing/HeroSection";
-import ProblemSection from "@/components/landing/ProblemSection";
-import HowItWorks from "@/components/landing/HowItWorks";
-import FeaturesSection from "@/components/landing/FeaturesSection";
-import MatchingEngine from "@/components/landing/MatchingEngine";
-import RevenueSection from "@/components/landing/RevenueSection";
-import Footer from "@/components/landing/Footer";
+import LandingContent from "@/components/landing/LandingContent";
+import CursorReveal from "@/components/landing/CursorReveal";
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background overflow-hidden">
       <Navbar />
-      <HeroSection />
-      <ProblemSection />
-      <HowItWorks />
-      <FeaturesSection />
-      <MatchingEngine />
-      <RevenueSection />
-      <Footer />
+      <CursorReveal
+        darkChildren={
+          <div className="bg-[hsl(224,30%,6%)] text-[hsl(210,40%,98%)]" style={{ pointerEvents: "none" }}>
+            <LandingContent />
+          </div>
+        }
+      >
+        <LandingContent />
+      </CursorReveal>
     </div>
   );
 };
