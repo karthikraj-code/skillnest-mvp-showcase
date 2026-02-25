@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles, GraduationCap, Zap, Globe } from "lucide-react";
+import { ArrowRight, Sparkles, GraduationCap, Zap, Globe, Code, Palette, Camera, BarChart3, Rocket, Heart, Star, Briefcase, Music } from "lucide-react";
 import { motion } from "framer-motion";
 import { ScrollReveal, FloatingElement, MagneticButton } from "@/components/animations/AnimationUtils";
 
@@ -18,18 +18,53 @@ const HeroSection = () => (
       <div className="h-48 w-48 rounded-full bg-secondary/5 blur-3xl" />
     </FloatingElement>
     <FloatingElement duration={5} distance={15} delay={1} className="absolute top-40 left-[20%] hidden lg:block">
-      <div className="h-20 w-20 rounded-2xl border border-primary/10 bg-primary/5 backdrop-blur-sm flex items-center justify-center rotate-12">
-        <GraduationCap className="h-8 w-8 text-primary/40" />
+      <div className="h-20 w-20 rounded-2xl glass flex items-center justify-center rotate-12 shadow-elevated">
+        <GraduationCap className="h-8 w-8 text-primary/60" />
       </div>
     </FloatingElement>
     <FloatingElement duration={6} distance={18} delay={3} className="absolute bottom-32 right-[20%] hidden lg:block">
-      <div className="h-16 w-16 rounded-xl border border-secondary/10 bg-secondary/5 backdrop-blur-sm flex items-center justify-center -rotate-6">
-        <Zap className="h-6 w-6 text-secondary/40" />
+      <div className="h-16 w-16 rounded-xl glass flex items-center justify-center -rotate-6 shadow-elevated">
+        <Zap className="h-6 w-6 text-secondary/60" />
       </div>
     </FloatingElement>
     <FloatingElement duration={8} distance={12} delay={4} className="absolute top-60 right-[35%] hidden lg:block">
-      <div className="h-14 w-14 rounded-full border border-info/10 bg-info/5 backdrop-blur-sm flex items-center justify-center">
-        <Globe className="h-5 w-5 text-info/40" />
+      <div className="h-14 w-14 rounded-full glass flex items-center justify-center shadow-elevated">
+        <Globe className="h-5 w-5 text-info/60" />
+      </div>
+    </FloatingElement>
+    <FloatingElement duration={7} distance={20} delay={2} className="absolute top-28 left-[8%] hidden lg:block">
+      <div className="h-14 w-14 rounded-2xl glass flex items-center justify-center rotate-6 shadow-elevated">
+        <Code className="h-6 w-6 text-primary/50" />
+      </div>
+    </FloatingElement>
+    <FloatingElement duration={9} distance={14} delay={5} className="absolute bottom-48 left-[30%] hidden lg:block">
+      <div className="h-12 w-12 rounded-xl glass flex items-center justify-center -rotate-12 shadow-elevated">
+        <Palette className="h-5 w-5 text-secondary/50" />
+      </div>
+    </FloatingElement>
+    <FloatingElement duration={6} distance={22} delay={1.5} className="absolute top-72 right-[10%] hidden lg:block">
+      <div className="h-16 w-16 rounded-2xl glass flex items-center justify-center rotate-3 shadow-elevated">
+        <Camera className="h-6 w-6 text-info/50" />
+      </div>
+    </FloatingElement>
+    <FloatingElement duration={10} distance={10} delay={3.5} className="absolute bottom-20 right-[40%] hidden lg:block">
+      <div className="h-12 w-12 rounded-full glass flex items-center justify-center shadow-elevated">
+        <BarChart3 className="h-5 w-5 text-primary/50" />
+      </div>
+    </FloatingElement>
+    <FloatingElement duration={5.5} distance={16} delay={0.5} className="absolute top-16 right-[45%] hidden lg:block">
+      <div className="h-10 w-10 rounded-lg glass flex items-center justify-center -rotate-8 shadow-elevated">
+        <Rocket className="h-4 w-4 text-secondary/50" />
+      </div>
+    </FloatingElement>
+    <FloatingElement duration={8} distance={18} delay={4.5} className="absolute bottom-60 left-[5%] hidden lg:block">
+      <div className="h-14 w-14 rounded-xl glass flex items-center justify-center rotate-15 shadow-elevated">
+        <Briefcase className="h-5 w-5 text-info/50" />
+      </div>
+    </FloatingElement>
+    <FloatingElement duration={7.5} distance={13} delay={2.5} className="absolute top-48 left-[42%] hidden lg:block">
+      <div className="h-10 w-10 rounded-full glass flex items-center justify-center shadow-elevated">
+        <Star className="h-4 w-4 text-warning/50" />
       </div>
     </FloatingElement>
 
