@@ -4,6 +4,7 @@ import ProblemSection from "@/components/landing/ProblemSection";
 import HowItWorks from "@/components/landing/HowItWorks";
 import FeaturesSection from "@/components/landing/FeaturesSection";
 import MatchingEngine from "@/components/landing/MatchingEngine";
+import DarkShowcase from "@/components/landing/DarkShowcase";
 import RevenueSection from "@/components/landing/RevenueSection";
 import Footer from "@/components/landing/Footer";
 
@@ -16,6 +17,7 @@ const Index = () => {
       <HowItWorks />
       <FeaturesSection />
       <MatchingEngine />
+      <DarkShowcase />
       <RevenueSection />
       <Footer />
     </div>
