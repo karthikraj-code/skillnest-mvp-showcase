@@ -88,7 +88,7 @@ const HeroSection = () => (
         transition={{ duration: 0.8, delay: 0.2, ease: [0.25, 0.46, 0.45, 0.94] }}
         className="font-display text-5xl font-bold tracking-tight text-foreground sm:text-7xl lg:text-8xl"
       >
-        Skill<span className="text-gradient">Nest</span>
+        Gig<span className="text-gradient">Campus</span>
       </motion.h1>
 
       <motion.div
