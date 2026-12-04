@@ -1,10 +1,10 @@
 import { StudentProfile, ClientProfile, ProjectItem, ApplicationItem, ScreeningAttempt, ResearchMetrics } from "@/types/platform";
 import { createSkillVector, computePCA6D } from "./quantumEngine";
-import studentsDatasetJson from "../../../datasets/students.json";
-import projectsDatasetJson from "../../../datasets/projects.json";
-import screeningsDatasetJson from "../../../datasets/screening_samples.json";
-import experimentalSetupJson from "../../../datasets/experimental_setup.json";
-import quantumKernelMatrixJson from "../../../datasets/quantum_kernel_matrix.json";
+import studentsDatasetJson from "@/data/datasets/students.json";
+import projectsDatasetJson from "@/data/datasets/projects.json";
+import screeningsDatasetJson from "@/data/datasets/screening_samples.json";
+import experimentalSetupJson from "@/data/datasets/experimental_setup.json";
+import quantumKernelMatrixJson from "@/data/datasets/quantum_kernel_matrix.json";
 
 const STUDENT_AVATARS: Record<string, string> = {
   student_1: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",

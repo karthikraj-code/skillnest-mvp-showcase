@@ -1,5 +1,5 @@
 import { SkillItem, StudentProfile, ProjectItem, RecommendationResult, ClusterInfo } from "@/types/platform";
-import skillTaxonomyJson from "../../../datasets/skill_taxonomy.json";
+import skillTaxonomyJson from "@/data/datasets/skill_taxonomy.json";
 
 // ============================================================
 // 1. 40-DIMENSIONAL SKILL TAXONOMY & NORMALIZATION DICTIONARY
